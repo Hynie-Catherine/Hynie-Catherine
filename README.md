@@ -4,7 +4,7 @@
 💼 **Quality Engineer** | Writing test cases for **Microsoft Project** using **Playwright**, **TypeScript**, and **JavaScript**  
 📊 **Data Science Intern** @ LTI Mindtree  
 🔐 Passionate about **Cybersecurity**, automation, and clean code  
-🌱 Currently learning: Secure coding practices, network protocols, and ethical hacking basics  
+🌱 Learning AI-assisted Test Case Generation, Automation Framework Development, and MCP Integration.
 📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/hynie-catherine-e-7600b320a/)
 
 ---
